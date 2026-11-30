@@ -33,7 +33,7 @@ jobs:
         id: ndk
         uses: nttld/setup-ndk@v1
         with:
-          ndk-version: 27.2.12479018
+          ndk-version: r27c
           link-to-sdk: true
 
       - name: Set NDK environment
