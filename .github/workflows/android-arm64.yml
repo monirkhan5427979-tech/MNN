@@ -14,20 +14,20 @@ jobs:
 
     steps:
       - name: Checkout latest MNN source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: alibaba/MNN
           ref: master
           submodules: true
 
       - name: Setup Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Setup Android NDK
         id: ndk
